@@ -19,7 +19,7 @@
             "open_issues": 7,
             "owner": "sparrowcode",
             "repo": "AlertKit",
-            "stars": 2642,
+            "stars": 2643,
             "topics": [
               "alert",
               "alert-controller",
@@ -193,7 +193,7 @@
             "open_issues": 6,
             "owner": "maustinstar",
             "repo": "shiny",
-            "stars": 1092,
+            "stars": 1093,
             "topics": [
               "gyroscope",
               "ios",
@@ -1546,7 +1546,7 @@
             "open_issues": 0,
             "owner": "vmanot",
             "repo": "SwiftDB",
-            "stars": 338,
+            "stars": 339,
             "topics": [
               "attribute",
               "codable",
@@ -1649,7 +1649,7 @@
             "open_issues": 31,
             "owner": "SwiftUIX",
             "repo": "SwiftUIX",
-            "stars": 8205,
+            "stars": 8206,
             "topics": [
               "attributedstring",
               "backwards-compatibility",
@@ -2747,7 +2747,7 @@
             "id": 1249253355,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-27T10:10:38Z",
+            "last_commit": "2026-11-28T19:00:24Z",
             "open_issues": 0,
             "owner": "artembobkin",
             "repo": "ImmersiveMap",
@@ -3241,7 +3241,7 @@
             "open_issues": 12,
             "owner": "nachonavarro",
             "repo": "Pages",
-            "stars": 882,
+            "stars": 883,
             "topics": [
               "ios",
               "paging",
@@ -3775,7 +3775,7 @@
             "open_issues": 10,
             "owner": "VergeGroup",
             "repo": "swift-verge",
-            "stars": 810,
+            "stars": 811,
             "topics": [
               "data-driven",
               "dispatcher",
@@ -4109,7 +4109,7 @@
             "open_issues": 7,
             "owner": "weitieda",
             "repo": "bottom-sheet",
-            "stars": 865,
+            "stars": 866,
             "topics": [
               "animation",
               "card",
@@ -4783,7 +4783,7 @@
             "open_issues": 2,
             "owner": "exyte",
             "repo": "PopupView",
-            "stars": 4064,
+            "stars": 4065,
             "topics": [
               "popup",
               "swiftui",
@@ -5111,7 +5111,7 @@
             "open_issues": 33,
             "owner": "stleamist",
             "repo": "BetterSafariView",
-            "stars": 642,
+            "stars": 641,
             "topics": [
               "aswebauthenticationsession",
               "ios",
@@ -5155,7 +5155,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:37:40.209Z",
+    "last_updated": "2026-11-29T15:38:49.380Z",
     "original_repository_info": {
       "archived": false,
       "description": ":rocket: Awesome SwiftUI Libraries ",
