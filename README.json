@@ -96,7 +96,7 @@
             "open_issues": 6,
             "owner": "neel-makhecha",
             "repo": "AlertX",
-            "stars": 256,
+            "stars": 255,
             "topics": []
           },
           "first_seen": "2026-08-28T18:46:46.752Z"
@@ -123,7 +123,7 @@
             "open_issues": 20,
             "owner": "amosgyamfi",
             "repo": "open-swiftui-animations",
-            "stars": 5697,
+            "stars": 5699,
             "topics": [
               "animations",
               "app-animations",
@@ -985,7 +985,7 @@
             "open_issues": 95,
             "owner": "AppPear",
             "repo": "ChartView",
-            "stars": 5648,
+            "stars": 5649,
             "topics": [
               "chart",
               "charts",
@@ -2642,7 +2642,7 @@
             "open_issues": 62,
             "owner": "gonzalezreal",
             "repo": "swift-markdown-ui",
-            "stars": 3939,
+            "stars": 3940,
             "topics": [
               "cmark",
               "commonmark",
@@ -2793,7 +2793,7 @@
             "open_issues": 2,
             "owner": "inventhq",
             "repo": "dot-globe",
-            "stars": 127,
+            "stars": 128,
             "topics": []
           },
           "first_seen": "2026-08-28T18:46:46.752Z"
@@ -3701,7 +3701,7 @@
             "open_issues": 0,
             "owner": "thislooksfun",
             "repo": "SwiftlySearch",
-            "stars": 219,
+            "stars": 220,
             "topics": [
               "combine",
               "combine-framework",
@@ -4140,7 +4140,7 @@
             "open_issues": 6,
             "owner": "nerdsupremacist",
             "repo": "Snap",
-            "stars": 793,
+            "stars": 792,
             "topics": [
               "drawer",
               "swiftui"
@@ -4783,7 +4783,7 @@
             "open_issues": 2,
             "owner": "exyte",
             "repo": "PopupView",
-            "stars": 4064,
+            "stars": 4063,
             "topics": [
               "popup",
               "swiftui",
@@ -4984,7 +4984,7 @@
             "open_issues": 7,
             "owner": "quassum",
             "repo": "SwiftUI-Tooltip",
-            "stars": 375,
+            "stars": 374,
             "topics": [
               "apple",
               "swift",
@@ -5155,7 +5155,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T02:48:30.488Z",
+    "last_updated": "2026-12-03T07:36:39.802Z",
     "original_repository_info": {
       "archived": false,
       "description": ":rocket: Awesome SwiftUI Libraries ",
